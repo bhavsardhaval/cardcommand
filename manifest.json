@@ -1,0 +1,10 @@
+{
+  "name": "CardCommand Vault",
+  "short_name": "CardCommand",
+  "description": "Local-first encrypted credit card manager and statement tracker",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait"
+}
